@@ -1,0 +1,479 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سوق حلب — لوحة تحكم المالك</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="239b0ea95218c6d4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#14213D',
+        'gold': '#D4AF37',
+        'silver': '#C5CAD3',
+        'light-silver': '#F2F3F6',
+        'whatsapp': '#075E54',
+        'on-whatsapp': '#FFFFFF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'primary': '#14213D',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D9E2FF',
+        'on-primary-container': '#0D1B36',
+        'secondary': '#D4AF37',
+        'on-secondary': '#14213D',
+        'secondary-container': '#FFEFCC',
+        'on-secondary-container': '#3C2F00',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'surface': '#F2F3F6',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F8F9FC',
+        'surface-container': '#E9EEF7',
+        'surface-container-high': '#E4E8F2',
+        'on-surface': '#14213D',
+        'on-surface-variant': '#45464D',
+        'outline': '#75777E',
+        'outline-variant': '#C5CAD3',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Reem Kufi"', 'sans-serif'],
+        'headline': ['"Reem Kufi"', 'sans-serif'],
+        'title': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@600;700&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Cairo:wght@600;700&amp;family=Amiri:wght@700&amp;family=Tajawal:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased overflow-x-hidden">
+
+  <div class="min-h-[884px] w-full max-w-md mx-auto bg-surface flex flex-col pb-24 overflow-x-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Owner Top Header -->
+    <header class="sticky top-0 z-30 bg-primary text-on-primary px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../souq-halab-storefront/SouqHalabStorefront.html" aria-label="العودة للمتجر" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container-lowest text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </a>
+        <div>
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-primary">لوحة تحكم المالك</h1>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">إدارة متجر سوق حلب • خاص بالمالك</p>
+        </div>
+      </div>
+
+      <span data-design-text-token="label-sm" class="px-gutter-md py-gutter-xs rounded-full bg-secondary text-on-secondary font-label text-label-sm">
+        المالك
+      </span>
+    </header>
+
+    <main class="flex-1 px-gutter-lg pt-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Quick KPI Summary -->
+      <section aria-label="ملخص المتجر" class="grid grid-cols-3 gap-gutter-sm">
+        <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">المنتجات</span>
+          <span id="statProducts" data-design-text-token="headline-md" class="font-headline text-headline-md text-primary tabular-nums">0</span>
+        </div>
+        <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">الأقسام</span>
+          <span id="statCategories" data-design-text-token="headline-md" class="font-headline text-headline-md text-primary tabular-nums">5</span>
+        </div>
+        <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">المحافظات</span>
+          <span id="statGovs" data-design-text-token="headline-md" class="font-headline text-headline-md text-primary tabular-nums">14</span>
+        </div>
+      </section>
+
+      <!-- Admin Section Tabs -->
+      <section aria-label="أقسام الإدارة" class="grid grid-cols-3 gap-gutter-xs bg-surface-container-lowest p-gutter-xs rounded-full border border-outline-variant">
+        <button type="button" data-panel="catalog" class="admin-tab py-gutter-sm px-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-sm text-center">المنتجات</button>
+        <button type="button" data-panel="appearance" class="admin-tab py-gutter-sm px-gutter-sm rounded-full text-on-surface font-label text-label-sm text-center">المظهر</button>
+        <button type="button" data-panel="governorates" class="admin-tab py-gutter-sm px-gutter-sm rounded-full text-on-surface font-label text-label-sm text-center">المحافظات</button>
+      </section>
+
+      <!-- Panel 1: Catalog (1. إضافة منتجات, 2. إضافة قسم, 3. تعديل سعر, 4. إضافة صورة) -->
+      <div id="panel-catalog" class="admin-panel flex flex-col gap-gutter-md">
+
+        <!-- 1. إضافة منتج -->
+        <section class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">add_box</span>
+            <span>1. إضافة منتج جديد</span>
+          </h2>
+          <input id="dashNewName" type="text" placeholder="اسم المنتج" class="w-full rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm text-body-md text-on-surface">
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <select id="dashNewCat" class="rounded-md border border-outline-variant bg-surface px-gutter-sm py-gutter-sm text-body-md text-on-surface">
+              <option value="ملابس">ملابس</option>
+              <option value="هواتف">هواتف</option>
+              <option value="سيارات">سيارات</option>
+              <option value="دراجات">دراجات</option>
+              <option value="إلكترونيات">إلكترونيات</option>
+            </select>
+            <select id="dashNewGov" class="rounded-md border border-outline-variant bg-surface px-gutter-sm py-gutter-sm text-body-md text-on-surface">
+              <option value="حلب">حلب</option>
+              <option value="دمشق">دمشق</option>
+              <option value="ريف دمشق">ريف دمشق</option>
+              <option value="حمص">حمص</option>
+              <option value="حماة">حماة</option>
+              <option value="اللاذقية">اللاذقية</option>
+              <option value="طرطوس">طرطوس</option>
+              <option value="إدلب">إدلب</option>
+              <option value="دير الزور">دير الزور</option>
+              <option value="الحسكة">الحسكة</option>
+              <option value="الرقة">الرقة</option>
+              <option value="درعا">درعا</option>
+              <option value="السويداء">السويداء</option>
+              <option value="القنيطرة">القنيطرة</option>
+            </select>
+          </div>
+          <input id="dashNewPrice" type="number" placeholder="السعر بالليرة السورية (ل.س)" class="w-full rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm text-body-md text-on-surface tabular-nums">
+          <button id="dashAddProdBtn" type="button" class="w-full py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg">حفظ وإضافة المنتج</button>
+          <p id="dashProdFeedback" class="text-label-sm text-success hidden">تمت إضافة المنتج بنجاح</p>
+        </section>
+
+        <!-- 2. إضافة قسم -->
+        <section class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">category</span>
+            <span>2. إضافة قسم جديد</span>
+          </h2>
+          <div class="flex gap-gutter-sm">
+            <input id="dashNewCatInput" type="text" placeholder="اسم القسم الجديد..." class="flex-1 min-w-0 rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm text-body-md text-on-surface">
+            <button id="dashAddCatBtn" type="button" class="shrink-0 px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-sm">إضافة</button>
+          </div>
+          <div id="dashCatList" class="flex flex-wrap gap-gutter-xs pt-gutter-xs"></div>
+        </section>
+
+        <!-- 3. تعديل سعر منتج + 4. إضافة صورة منتج -->
+        <section class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">edit</span>
+            <span>3 و 4. تعديل سعر أو صورة منتج</span>
+          </h2>
+          <select id="dashEditSelect" class="w-full rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm text-body-md text-on-surface">
+            <option value>لا توجد منتجات مضافة بعد</option>
+          </select>
+          <div class="flex gap-gutter-sm">
+            <input id="dashEditPrice" type="number" placeholder="السعر الجديد (ل.س)" class="flex-1 min-w-0 rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm text-body-md text-on-surface tabular-nums">
+            <button id="dashSavePriceBtn" type="button" class="shrink-0 px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-sm">تحديث السعر</button>
+          </div>
+          <label class="flex flex-col gap-gutter-xs pt-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">رفع صورة جديدة للمنتج المحدد:</span>
+            <input type="file" accept="image/*" class="w-full text-label-sm text-on-surface-variant file:ml-gutter-sm file:py-gutter-xs file:px-gutter-md file:rounded-full file:border-0 file:bg-primary file:text-on-primary">
+          </label>
+          <div class="pt-gutter-xs border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">إزالة المنتج المحدد نهائياً</span>
+            <button id="dashDeleteProdBtn" type="button" class="shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-error text-on-error font-label text-label-sm">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">delete</span>
+              <span>حذف المنتج</span>
+            </button>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Panel 2: Appearance (5. واجهة الموقع, 6. الألوان, 7. الخطوط, 8. الهوية البصرية) -->
+      <div id="panel-appearance" class="admin-panel hidden flex flex-col gap-gutter-md">
+
+        <!-- 5. تغيير واجهة الموقع -->
+        <section class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">view_quilt</span>
+            <span>5. تغيير واجهة الموقع</span>
+          </h2>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <button type="button" class="py-gutter-sm px-gutter-md rounded-md bg-primary text-on-primary font-label text-label-sm">شبكة (عمودين)</button>
+            <button type="button" class="py-gutter-sm px-gutter-md rounded-md bg-surface border border-outline-variant text-on-surface font-label text-label-sm">قائمة مفصلة</button>
+          </div>
+        </section>
+
+        <!-- 6. تغيير الألوان -->
+        <section class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">palette</span>
+            <span>6. تغيير ألوان الموقع</span>
+          </h2>
+          <div class="grid grid-cols-3 gap-gutter-sm">
+            <button type="button" class="py-gutter-sm px-gutter-xs rounded-md border-2 border-primary bg-surface text-on-surface font-label text-label-sm">كحلي وذهبي</button>
+            <button type="button" class="py-gutter-sm px-gutter-xs rounded-md border border-outline-variant bg-surface text-on-surface font-label text-label-sm">زمردي وذهبي</button>
+            <button type="button" class="py-gutter-sm px-gutter-xs rounded-md border border-outline-variant bg-surface text-on-surface font-label text-label-sm">عنابي وذهبي</button>
+          </div>
+        </section>
+
+        <!-- 7. تغيير خطوط الكتابة -->
+        <section class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">text_fields</span>
+            <span>7. تغيير خطوط الكتابة</span>
+          </h2>
+          <select class="w-full rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm text-body-md text-on-surface">
+            <option value="reem-ibm">Reem Kufi + IBM Plex Sans Arabic (الأصلي)</option>
+            <option value="cairo-tajawal">Cairo + Tajawal</option>
+            <option value="amiri-ibm">Amiri + IBM Plex Sans Arabic</option>
+          </select>
+        </section>
+
+        <!-- 8. إضافة صورة هوية بصرية -->
+        <section class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">badge</span>
+            <span>8. صورة الهوية البصرية</span>
+          </h2>
+          <div class="flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBPVeS-SMBpONx6hb-0Tj-Nno-Q-Y-yI-z2AVurWiC6wKVzYfzPjZZBLtpjzr6v3qU9Lvgl4-BU_SRn7I9dHGjFldfucNJaQsb6Ee2gG7cYot_4vjyP2FX_u7NWjfdzlQDnYICTJAiAMBdXLPdjZ2JHsVOpEBOoDb2NzmS3iZt5cTw98YLRQXdgU7Fs0x7uzGZbcVNi_r99sjYH6UgdFOd0OL3O6rTmFpWu2yfzyE1wWEQ3Z5p0BWPluAc" alt="الهوية الحالية" class="w-14 h-14 rounded-md object-cover border border-outline-variant bg-primary" data-stitch-original-src="e83eeceae12f5238===../../uploads/file_000000004a588210ba0c4d1f1db5497e-68c48d.png">
+            <input type="file" accept="image/*" class="flex-1 text-label-sm text-on-surface-variant file:ml-gutter-sm file:py-gutter-xs file:px-gutter-md file:rounded-full file:border-0 file:bg-primary file:text-on-primary">
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Panel 3: All 14 Syrian Governorates -->
+      <div id="panel-governorates" class="admin-panel hidden flex flex-col gap-gutter-md">
+        <section class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">تغطية جميع المحافظات السورية</h2>
+            <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-secondary text-on-secondary font-label text-label-sm tabular-nums">14 / 14</span>
+          </div>
+          <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">تفعيل استقبال الطلبات والتوصيل في كل محافظة سورية:</p>
+          <div id="govListContainer" class="flex flex-col gap-gutter-xs pt-gutter-xs">
+            <!-- Populated by JS -->
+          </div>
+        </section>
+      </div>
+
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav aria-label="التنقل السفلي" class="fixed bottom-0 inset-x-0 max-w-md mx-auto z-30 bg-surface-container-lowest border-t border-outline-variant px-gutter-lg py-gutter-sm flex items-center justify-around">
+      <a href="../souq-halab-storefront/SouqHalabStorefront.html" class="flex flex-col items-center gap-gutter-xs text-on-surface-variant">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">storefront</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">المتجر</span>
+      </a>
+      <a href="../souq-halab-product-detail/SouqHalabProductDetail.html" class="flex flex-col items-center gap-gutter-xs text-on-surface-variant">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">inventory_2</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">المنتجات</span>
+      </a>
+      <a href="https://wa.me/963986803896" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center gap-gutter-xs text-whatsapp">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">chat</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">واتساب</span>
+      </a>
+      <button type="button" class="flex flex-col items-center gap-gutter-xs text-primary">
+        <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">admin_panel_settings</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">لوحة المالك</span>
+      </button>
+    </nav>
+
+  </div>
+
+  <script data-stitch-original-script="8e0839574b5bb8e8===../../images/product_electronics.jpg">
+    (function () {
+      const syrianGovs = [
+        'حلب', 'دمشق', 'ريف دمشق', 'حمص', 'حماة', 'اللاذقية', 'طرطوس',
+        'إدلب', 'دير الزور', 'الحسكة', 'الرقة', 'درعا', 'السويداء', 'القنيطرة'
+      ];
+      let products = [];
+      try {
+        const stored = JSON.parse(localStorage.getItem('souq_halab_products') || '[]');
+        if (Array.isArray(stored)) products = stored;
+      } catch (e) { products = []; }
+
+      const saveProducts = () => {
+        try {
+          localStorage.setItem('souq_halab_products', JSON.stringify(products));
+        } catch (e) {}
+      };
+
+      const cats = ['ملابس', 'هواتف', 'سيارات', 'دراجات', 'إلكترونيات'];
+
+      function syncProductSelect() {
+        const sel = document.getElementById('dashEditSelect');
+        sel.innerHTML = '';
+        if (products.length === 0) {
+          sel.add(new Option('لا توجد منتجات مضافة بعد', ''));
+        } else {
+          products.forEach((p) => {
+            sel.add(new Option(p.name + ' (' + Number(p.price).toLocaleString('en-US') + ' ل.س)', p.id));
+          });
+        }
+        document.getElementById('statProducts').textContent = products.length;
+      }
+
+      function renderCats() {
+        const el = document.getElementById('dashCatList');
+        el.innerHTML = '';
+        cats.forEach((c, idx) => {
+          const chip = document.createElement('span');
+          chip.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-container text-on-surface font-label text-label-sm';
+          const labelSpan = document.createElement('span');
+          labelSpan.textContent = c;
+          const delBtn = document.createElement('button');
+          delBtn.type = 'button';
+          delBtn.setAttribute('aria-label', 'حذف قسم ' + c);
+          delBtn.className = 'inline-flex items-center justify-center text-error';
+          delBtn.innerHTML = '<span class="material-symbols-outlined text-label-lg" aria-hidden="true">close</span>';
+          delBtn.addEventListener('click', () => {
+            cats.splice(idx, 1);
+            renderCats();
+          });
+          chip.appendChild(labelSpan);
+          chip.appendChild(delBtn);
+          el.appendChild(chip);
+        });
+        document.getElementById('statCategories').textContent = cats.length;
+      }
+
+      function renderGovs() {
+        const el = document.getElementById('govListContainer');
+        el.innerHTML = '';
+        syrianGovs.forEach((gov) => {
+          const row = document.createElement('label');
+          row.className = 'flex items-center justify-between bg-surface border border-outline-variant rounded-md px-gutter-md py-gutter-sm';
+          row.innerHTML =
+            '<span class="font-title text-title-md text-on-surface">' + gov + '</span>' +
+            '<input type="checkbox" checked class="rounded text-primary focus:ring-primary">';
+          el.appendChild(row);
+        });
+      }
+
+      document.querySelectorAll('.admin-tab').forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const target = tab.dataset.panel;
+          document.querySelectorAll('.admin-tab').forEach((t) => {
+            const active = t.dataset.panel === target;
+            t.className = active
+              ? 'admin-tab py-gutter-sm px-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-sm text-center'
+              : 'admin-tab py-gutter-sm px-gutter-sm rounded-full text-on-surface font-label text-label-sm text-center';
+          });
+          document.querySelectorAll('.admin-panel').forEach((p) => {
+            p.classList.toggle('hidden', p.id !== 'panel-' + target);
+          });
+        });
+      });
+
+      document.getElementById('dashAddProdBtn').addEventListener('click', () => {
+        const name = document.getElementById('dashNewName').value.trim();
+        const category = document.getElementById('dashNewCat').value;
+        const governorate = document.getElementById('dashNewGov').value;
+        const price = Number(document.getElementById('dashNewPrice').value) || 500000;
+        if (!name) return;
+        products.unshift({
+          id: Date.now(),
+          name,
+          category,
+          governorate,
+          price,
+          source: 'store',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrAvx6a0ykGRd6hoiOkKncUCZJgHfFB3lR4JuaplM-EIvQEfMyL8u_Fpc7UHs_APUxmx9S7LdGSy2gnjgvFiAQqWm0XxFZJVa7QQYlNRg_8ExFXrCSu5EOjfk2xoVDDyPtw5TOmJp4ipOaPJfsDtO1DaUjt-cFdqYtWCZy0YSl7nZk2PxGSAgt5cEiVh9rtUaQYIkl6mxybuIiMkWoZcl06l1_6vmSQtHl3Trh61zI9u-wBPRoKQO911XOz9V8Y'
+        });
+        saveProducts();
+        syncProductSelect();
+        document.getElementById('dashNewName').value = '';
+        document.getElementById('dashNewPrice').value = '';
+        document.getElementById('dashProdFeedback').classList.remove('hidden');
+      });
+
+      document.getElementById('dashAddCatBtn').addEventListener('click', () => {
+        const val = document.getElementById('dashNewCatInput').value.trim();
+        if (!val) return;
+        cats.push(val);
+        document.getElementById('dashNewCatInput').value = '';
+        renderCats();
+      });
+
+      document.getElementById('dashSavePriceBtn').addEventListener('click', () => {
+        const id = Number(document.getElementById('dashEditSelect').value);
+        const newPrice = Number(document.getElementById('dashEditPrice').value);
+        if (!id || !newPrice) return;
+        const target = products.find((p) => p.id === id);
+        if (target) {
+          target.price = newPrice;
+          saveProducts();
+          syncProductSelect();
+          document.getElementById('dashEditPrice').value = '';
+        }
+      });
+
+      document.getElementById('dashDeleteProdBtn').addEventListener('click', () => {
+        const id = Number(document.getElementById('dashEditSelect').value);
+        const idx = products.findIndex((p) => p.id === id);
+        if (idx !== -1) {
+          products.splice(idx, 1);
+          saveProducts();
+          syncProductSelect();
+        }
+      });
+
+      syncProductSelect();
+      renderCats();
+      renderGovs();
+    })();
+  </script>
+
+
+</body></html>
